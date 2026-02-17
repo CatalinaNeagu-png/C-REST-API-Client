@@ -23,3 +23,9 @@ pip-delete-this-directory.txt
 .idea/
 .vscode/
 .ropeproject
+
+# Compiled binaries and object files
+*.o
+*.out
+
+*.zip
